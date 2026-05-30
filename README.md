@@ -1,5 +1,4 @@
 # <div align="center">LambiKYT</div>
-
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=46&duration=3500&pause=1200&color=00FFCC&center=true&vCenter=true&width=900&lines=LambiKYT;Windows+Internals;Reverse+Engineering;Security+Tooling;Low-Level+Development" />
 </p>
