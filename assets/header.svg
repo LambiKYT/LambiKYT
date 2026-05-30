@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="150">
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00ffcc"/>
+      <stop offset="100%" stop-color="#b300ff"/>
+    </linearGradient>
+  </defs>
+  <text x="30" y="78" font-family="'JetBrains Mono','Fira Code',monospace" font-size="54" font-weight="900" fill="url(#g)">LambiKYT</text>
+  <text x="32" y="115" font-family="'JetBrains Mono','Fira Code',monospace" font-size="16" fill="#555">
+    syscall · reverse · automate
+  </text>
+  <line x1="30" y1="130" x2="380" y2="130" stroke="#222" stroke-width="1"/>
+</svg>
